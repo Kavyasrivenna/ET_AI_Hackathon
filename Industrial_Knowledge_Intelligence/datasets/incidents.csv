@@ -1,0 +1,101 @@
+incident_id,incident_date,equipment_id,incident_type,severity,description,root_cause,action_taken,reported_by,regulatory_notified
+1,2025-06-11,T-155,Major Accident,Low,High temperature trip during peak load on T-155,Cooling water valve malfunction,Valve serviced and system restarted,Mike Miller,False
+2,2025-05-03,T-118,Major Accident,High,Small steam leak observed on flange on T-118,Flange bolt loosening,Bolts tightened and gasket replaced,Sarah Connor,True
+3,2024-08-29,V-150,Regulatory Breach,Medium,High vibration detected on main shaft on V-150,Misalignment / bearing wear,Bearing replaced and aligned,Sarah Connor,False
+4,2026-01-10,M-175,Near Miss,Low,High vibration detected on main shaft on M-175,Misalignment / bearing wear,Bearing replaced and aligned,James Wilson,False
+5,2024-03-04,C-131,Near Miss,Low,Transient electrical surge caused motor trip on C-131,External grid fluctuation,Breaker reset and checks performed,Alex Mercer,False
+6,2025-05-29,C-188,Major Accident,Medium,Small lubricant spill during oil top-up on C-188,Handling spill,"Spill kit used, cleanup completed",Sarah Connor,False
+7,2024-08-14,M-179,Minor Incident,High,Minor gas leak from seal ring on M-179,O-ring degradation,O-ring replaced,Mike Miller,True
+8,2026-02-04,T-159,Major Accident,Low,Control signal loss for 5 minutes on T-159,Loose wiring harness,Terminals tightened,Alex Mercer,False
+9,2025-07-04,C-197,Minor Incident,Medium,External paint blistering due to heat transfer on C-197,Insulation breakdown,Refractory insulation patched,Robert Chen,False
+10,2025-06-22,B-111,Regulatory Breach,Medium,High vibration detected on main shaft on B-111,Misalignment / bearing wear,Bearing replaced and aligned,John Doe,False
+11,2024-04-24,E-173,Near Miss,Medium,Control signal loss for 5 minutes on E-173,Loose wiring harness,Terminals tightened,Mike Miller,False
+12,2025-07-03,M-174,Minor Incident,Low,Control signal loss for 5 minutes on M-174,Loose wiring harness,Terminals tightened,Alex Mercer,False
+13,2025-11-27,V-115,Minor Incident,Medium,Minor gas leak from seal ring on V-115,O-ring degradation,O-ring replaced,John Doe,False
+14,2025-04-01,V-166,Near Miss,Low,Control signal loss for 5 minutes on V-166,Loose wiring harness,Terminals tightened,Alex Mercer,False
+15,2025-07-31,T-159,Near Miss,Medium,Small lubricant spill during oil top-up on T-159,Handling spill,"Spill kit used, cleanup completed",James Wilson,False
+16,2025-02-09,P-103,Major Accident,Medium,Operator bypassed standard safety interlock on P-103,Human error / SOP deviation,Operator retrained and warning issued,Dave Clark,False
+17,2024-02-16,C-110,Regulatory Breach,Low,High temperature trip during peak load on C-110,Cooling water valve malfunction,Valve serviced and system restarted,Dave Clark,False
+18,2024-03-11,B-108,Regulatory Breach,Low,Safety valve popped early during operation on B-108,Calibration drift,Valve recalibrated and certified,Mike Miller,False
+19,2024-05-18,C-199,Regulatory Breach,Low,Safety valve popped early during operation on C-199,Calibration drift,Valve recalibrated and certified,Alex Mercer,False
+20,2025-01-19,T-149,Near Miss,Medium,Control signal loss for 5 minutes on T-149,Loose wiring harness,Terminals tightened,Mike Miller,False
+21,2024-12-22,V-184,Near Miss,Low,Control signal loss for 5 minutes on V-184,Loose wiring harness,Terminals tightened,Alex Mercer,False
+22,2024-05-10,C-168,Minor Incident,Medium,Small steam leak observed on flange on C-168,Flange bolt loosening,Bolts tightened and gasket replaced,Sarah Connor,False
+23,2025-11-20,C-160,Regulatory Breach,Medium,Operator bypassed standard safety interlock on C-160,Human error / SOP deviation,Operator retrained and warning issued,Mike Miller,False
+24,2024-12-20,T-159,Minor Incident,Low,High temperature trip during peak load on T-159,Cooling water valve malfunction,Valve serviced and system restarted,John Doe,False
+25,2025-03-05,T-185,Near Miss,Low,High temperature trip during peak load on T-185,Cooling water valve malfunction,Valve serviced and system restarted,John Doe,False
+26,2024-02-04,T-177,Regulatory Breach,Medium,Small steam leak observed on flange on T-177,Flange bolt loosening,Bolts tightened and gasket replaced,Mike Miller,False
+27,2024-02-15,V-195,Regulatory Breach,Low,Control signal loss for 5 minutes on V-195,Loose wiring harness,Terminals tightened,Mike Miller,False
+28,2026-03-05,C-197,Near Miss,Low,Small lubricant spill during oil top-up on C-197,Handling spill,"Spill kit used, cleanup completed",Mike Miller,False
+29,2025-08-12,B-194,Major Accident,Medium,High vibration detected on main shaft on B-194,Misalignment / bearing wear,Bearing replaced and aligned,Mike Miller,False
+30,2024-05-26,P-139,Minor Incident,Low,Small lubricant spill during oil top-up on P-139,Handling spill,"Spill kit used, cleanup completed",John Doe,False
+31,2025-08-28,B-172,Minor Incident,Medium,Safety valve popped early during operation on B-172,Calibration drift,Valve recalibrated and certified,Dave Clark,False
+32,2024-02-18,E-164,Major Accident,High,Safety valve popped early during operation on E-164,Calibration drift,Valve recalibrated and certified,Robert Chen,True
+33,2024-11-22,C-168,Regulatory Breach,Low,Small lubricant spill during oil top-up on C-168,Handling spill,"Spill kit used, cleanup completed",Alex Mercer,False
+34,2026-02-11,B-124,Regulatory Breach,Low,Operator bypassed standard safety interlock on B-124,Human error / SOP deviation,Operator retrained and warning issued,Sarah Connor,False
+35,2024-05-27,V-191,Regulatory Breach,High,Control signal loss for 5 minutes on V-191,Loose wiring harness,Terminals tightened,Alex Mercer,True
+36,2025-07-24,M-154,Minor Incident,Low,Small lubricant spill during oil top-up on M-154,Handling spill,"Spill kit used, cleanup completed",Mike Miller,False
+37,2025-10-24,B-143,Near Miss,High,High vibration detected on main shaft on B-143,Misalignment / bearing wear,Bearing replaced and aligned,John Doe,True
+38,2026-01-11,M-169,Minor Incident,Low,Safety valve popped early during operation on M-169,Calibration drift,Valve recalibrated and certified,James Wilson,False
+39,2025-09-09,E-178,Near Miss,High,Operator bypassed standard safety interlock on E-178,Human error / SOP deviation,Operator retrained and warning issued,Robert Chen,True
+40,2025-08-24,P-198,Minor Incident,Low,High vibration detected on main shaft on P-198,Misalignment / bearing wear,Bearing replaced and aligned,Sarah Connor,False
+41,2024-08-04,P-102,Minor Incident,High,High temperature trip during peak load on P-102,Cooling water valve malfunction,Valve serviced and system restarted,James Wilson,True
+42,2025-05-05,C-197,Minor Incident,Medium,Operator bypassed standard safety interlock on C-197,Human error / SOP deviation,Operator retrained and warning issued,Alex Mercer,False
+43,2025-07-19,C-131,Major Accident,Medium,Safety valve popped early during operation on C-131,Calibration drift,Valve recalibrated and certified,Alex Mercer,False
+44,2025-10-26,M-169,Major Accident,Low,High vibration detected on main shaft on M-169,Misalignment / bearing wear,Bearing replaced and aligned,Dave Clark,False
+45,2025-04-22,E-164,Near Miss,Medium,Minor gas leak from seal ring on E-164,O-ring degradation,O-ring replaced,Robert Chen,False
+46,2024-07-27,V-141,Major Accident,Low,Small steam leak observed on flange on V-141,Flange bolt loosening,Bolts tightened and gasket replaced,Dave Clark,False
+47,2026-01-29,P-129,Minor Incident,Low,Control signal loss for 5 minutes on P-129,Loose wiring harness,Terminals tightened,Dave Clark,False
+48,2026-01-07,M-175,Regulatory Breach,Low,Operator bypassed standard safety interlock on M-175,Human error / SOP deviation,Operator retrained and warning issued,Sarah Connor,False
+49,2025-01-23,T-130,Minor Incident,Low,High vibration detected on main shaft on T-130,Misalignment / bearing wear,Bearing replaced and aligned,Sarah Connor,False
+50,2026-04-21,P-198,Regulatory Breach,High,Minor gas leak from seal ring on P-198,O-ring degradation,O-ring replaced,Alex Mercer,True
+51,2026-01-20,V-122,Major Accident,Low,Control signal loss for 5 minutes on V-122,Loose wiring harness,Terminals tightened,Alex Mercer,False
+52,2025-07-09,B-124,Near Miss,Medium,High temperature trip during peak load on B-124,Cooling water valve malfunction,Valve serviced and system restarted,Robert Chen,False
+53,2024-02-19,C-186,Near Miss,Low,Operator bypassed standard safety interlock on C-186,Human error / SOP deviation,Operator retrained and warning issued,John Doe,False
+54,2024-06-03,V-191,Near Miss,Low,Minor gas leak from seal ring on V-191,O-ring degradation,O-ring replaced,Sarah Connor,False
+55,2025-09-24,B-108,Regulatory Breach,Medium,Small steam leak observed on flange on B-108,Flange bolt loosening,Bolts tightened and gasket replaced,John Doe,False
+56,2025-07-18,M-169,Regulatory Breach,Low,Control signal loss for 5 minutes on M-169,Loose wiring harness,Terminals tightened,James Wilson,False
+57,2025-07-02,P-136,Major Accident,Low,Safety valve popped early during operation on P-136,Calibration drift,Valve recalibrated and certified,Robert Chen,False
+58,2024-04-19,M-123,Near Miss,Medium,Operator bypassed standard safety interlock on M-123,Human error / SOP deviation,Operator retrained and warning issued,Mike Miller,False
+59,2025-06-23,T-180,Major Accident,Medium,Small lubricant spill during oil top-up on T-180,Handling spill,"Spill kit used, cleanup completed",Robert Chen,False
+60,2024-03-21,P-151,Major Accident,High,Minor gas leak from seal ring on P-151,O-ring degradation,O-ring replaced,Dave Clark,True
+61,2025-12-14,V-132,Minor Incident,Low,High temperature trip during peak load on V-132,Cooling water valve malfunction,Valve serviced and system restarted,James Wilson,False
+62,2026-02-16,V-184,Near Miss,Low,Safety valve popped early during operation on V-184,Calibration drift,Valve recalibrated and certified,Alex Mercer,False
+63,2025-05-02,B-171,Near Miss,Medium,Transient electrical surge caused motor trip on B-171,External grid fluctuation,Breaker reset and checks performed,John Doe,False
+64,2025-03-20,E-164,Major Accident,Medium,High temperature trip during peak load on E-164,Cooling water valve malfunction,Valve serviced and system restarted,Dave Clark,False
+65,2024-08-23,V-106,Minor Incident,High,External paint blistering due to heat transfer on V-106,Insulation breakdown,Refractory insulation patched,Alex Mercer,True
+66,2024-02-17,T-135,Near Miss,Medium,Small lubricant spill during oil top-up on T-135,Handling spill,"Spill kit used, cleanup completed",Dave Clark,False
+67,2025-11-04,E-173,Near Miss,Low,High vibration detected on main shaft on E-173,Misalignment / bearing wear,Bearing replaced and aligned,John Doe,False
+68,2025-08-24,T-127,Minor Incident,Medium,Safety valve popped early during operation on T-127,Calibration drift,Valve recalibrated and certified,John Doe,False
+69,2024-06-15,P-139,Minor Incident,Medium,Safety valve popped early during operation on P-139,Calibration drift,Valve recalibrated and certified,James Wilson,False
+70,2024-12-05,P-170,Regulatory Breach,Medium,Transient electrical surge caused motor trip on P-170,External grid fluctuation,Breaker reset and checks performed,Robert Chen,False
+71,2026-01-11,E-189,Near Miss,Medium,High vibration detected on main shaft on E-189,Misalignment / bearing wear,Bearing replaced and aligned,John Doe,False
+72,2025-03-23,E-113,Minor Incident,Medium,High vibration detected on main shaft on E-113,Misalignment / bearing wear,Bearing replaced and aligned,Dave Clark,False
+73,2025-09-20,C-199,Regulatory Breach,High,High vibration detected on main shaft on C-199,Misalignment / bearing wear,Bearing replaced and aligned,John Doe,True
+74,2024-10-06,M-182,Regulatory Breach,Low,High vibration detected on main shaft on M-182,Misalignment / bearing wear,Bearing replaced and aligned,Dave Clark,False
+75,2025-03-18,T-149,Minor Incident,Medium,Safety valve popped early during operation on T-149,Calibration drift,Valve recalibrated and certified,John Doe,False
+76,2025-09-25,C-199,Major Accident,Medium,High temperature trip during peak load on C-199,Cooling water valve malfunction,Valve serviced and system restarted,John Doe,False
+77,2024-06-06,T-135,Regulatory Breach,Medium,Transient electrical surge caused motor trip on T-135,External grid fluctuation,Breaker reset and checks performed,James Wilson,False
+78,2024-11-20,V-150,Major Accident,Low,Small steam leak observed on flange on V-150,Flange bolt loosening,Bolts tightened and gasket replaced,Sarah Connor,False
+79,2025-01-03,T-157,Major Accident,Low,High temperature trip during peak load on T-157,Cooling water valve malfunction,Valve serviced and system restarted,Mike Miller,False
+80,2025-04-04,M-156,Regulatory Breach,Low,High temperature trip during peak load on M-156,Cooling water valve malfunction,Valve serviced and system restarted,Sarah Connor,False
+81,2024-04-05,B-171,Major Accident,High,Small steam leak observed on flange on B-171,Flange bolt loosening,Bolts tightened and gasket replaced,Sarah Connor,True
+82,2025-02-01,E-153,Near Miss,Medium,Control signal loss for 5 minutes on E-153,Loose wiring harness,Terminals tightened,Mike Miller,False
+83,2025-06-17,M-174,Minor Incident,Medium,Transient electrical surge caused motor trip on M-174,External grid fluctuation,Breaker reset and checks performed,Mike Miller,False
+84,2024-11-04,T-135,Major Accident,Low,High temperature trip during peak load on T-135,Cooling water valve malfunction,Valve serviced and system restarted,Mike Miller,False
+85,2024-10-09,M-156,Regulatory Breach,Low,High temperature trip during peak load on M-156,Cooling water valve malfunction,Valve serviced and system restarted,Sarah Connor,False
+86,2024-09-09,E-133,Regulatory Breach,Medium,Operator bypassed standard safety interlock on E-133,Human error / SOP deviation,Operator retrained and warning issued,Alex Mercer,False
+87,2024-05-18,E-114,Major Accident,Low,Safety valve popped early during operation on E-114,Calibration drift,Valve recalibrated and certified,Sarah Connor,False
+88,2025-01-24,T-180,Major Accident,Low,Safety valve popped early during operation on T-180,Calibration drift,Valve recalibrated and certified,Robert Chen,False
+89,2025-08-31,V-184,Minor Incident,Low,External paint blistering due to heat transfer on V-184,Insulation breakdown,Refractory insulation patched,James Wilson,False
+90,2025-05-05,C-126,Major Accident,Low,Safety valve popped early during operation on C-126,Calibration drift,Valve recalibrated and certified,Sarah Connor,False
+91,2026-01-22,T-138,Regulatory Breach,High,Operator bypassed standard safety interlock on T-138,Human error / SOP deviation,Operator retrained and warning issued,Sarah Connor,True
+92,2024-10-14,T-149,Regulatory Breach,Low,External paint blistering due to heat transfer on T-149,Insulation breakdown,Refractory insulation patched,Mike Miller,False
+93,2025-07-12,B-176,Minor Incident,Medium,Control signal loss for 5 minutes on B-176,Loose wiring harness,Terminals tightened,John Doe,False
+94,2025-04-17,B-194,Minor Incident,Low,Small lubricant spill during oil top-up on B-194,Handling spill,"Spill kit used, cleanup completed",Robert Chen,False
+95,2024-03-11,E-189,Regulatory Breach,Medium,Transient electrical surge caused motor trip on E-189,External grid fluctuation,Breaker reset and checks performed,James Wilson,False
+96,2024-09-04,P-139,Major Accident,Medium,Safety valve popped early during operation on P-139,Calibration drift,Valve recalibrated and certified,Robert Chen,False
+97,2024-03-16,T-149,Regulatory Breach,Critical,Minor gas leak from seal ring on T-149,O-ring degradation,O-ring replaced,Dave Clark,True
+98,2025-07-01,T-152,Regulatory Breach,Medium,High vibration detected on main shaft on T-152,Misalignment / bearing wear,Bearing replaced and aligned,James Wilson,False
+99,2025-08-31,M-169,Near Miss,Low,Operator bypassed standard safety interlock on M-169,Human error / SOP deviation,Operator retrained and warning issued,James Wilson,False
+100,2024-12-29,C-186,Minor Incident,Medium,Small steam leak observed on flange on C-186,Flange bolt loosening,Bolts tightened and gasket replaced,Dave Clark,False

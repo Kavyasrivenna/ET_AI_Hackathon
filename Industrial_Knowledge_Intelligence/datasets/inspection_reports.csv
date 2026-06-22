@@ -1,0 +1,111 @@
+report_id,equipment_id,inspection_date,inspector,parameters_checked,status,findings,actions_required
+1,V-195,2024-02-12,Ford Prefect,"{""temperature"": 94.5, ""pressure"": 9.0, ""vibration"": 2.01}",Fail,Slight thermal overload observed.,Verify cooling water flow rate and clean radiator.
+2,C-165,2024-06-03,David Attenborough,"{""temperature"": 67.0, ""pressure"": 12.4, ""vibration"": 7.2}",Warning,High vibration levels detected on drive shaft.,Schedule vibration analysis and bearing alignment.
+3,C-165,2025-10-23,Jane Goodall,"{""temperature"": 42.3, ""pressure"": 10.9, ""vibration"": 8.43}",Warning,High vibration levels detected on drive shaft.,Schedule vibration analysis and bearing alignment.
+4,V-147,2025-01-16,Arthur Dent,"{""temperature"": 63.2, ""pressure"": 11.8, ""vibration"": 5.93}",Warning,High vibration levels detected on drive shaft.,Schedule vibration analysis and bearing alignment.
+5,E-181,2025-10-24,Arthur Dent,"{""temperature"": 44.0, ""pressure"": 2.3, ""vibration"": 5.93}",Fail,High vibration levels detected on drive shaft.,Schedule vibration analysis and bearing alignment.
+6,E-133,2026-01-11,Leonard McCoy,"{""temperature"": 97.9, ""pressure"": 9.4, ""vibration"": 1.7}",Warning,Slight thermal overload observed.,Verify cooling water flow rate and clean radiator.
+7,M-175,2025-11-10,Jane Goodall,"{""temperature"": 95.0, ""pressure"": 5.3, ""vibration"": 5.75}",Fail,High vibration levels detected on drive shaft.,Schedule vibration analysis and bearing alignment.
+8,E-117,2025-09-01,Leonard McCoy,"{""temperature"": 96.3, ""pressure"": 5.3, ""vibration"": 3.51}",Fail,Slight thermal overload observed.,Verify cooling water flow rate and clean radiator.
+9,E-117,2025-11-17,Leonard McCoy,"{""temperature"": 89.7, ""pressure"": 11.3, ""vibration"": 5.98}",Warning,High vibration levels detected on drive shaft.,Schedule vibration analysis and bearing alignment.
+10,M-183,2025-11-17,Ford Prefect,"{""temperature"": 70.5, ""pressure"": 1.3, ""vibration"": 2.97}",Pass,Normal operation. All parameters within design thresholds.,None
+11,M-128,2024-12-15,Ford Prefect,"{""temperature"": 51.5, ""pressure"": 15.0, ""vibration"": 1.74}",Pass,Normal operation. All parameters within design thresholds.,None
+12,T-138,2026-03-18,David Attenborough,"{""temperature"": 70.5, ""pressure"": 8.6, ""vibration"": 6.41}",Warning,High vibration levels detected on drive shaft.,Schedule vibration analysis and bearing alignment.
+13,T-185,2024-12-10,Ellen Ripley,"{""temperature"": 47.9, ""pressure"": 6.3, ""vibration"": 1.8}",Pass,Normal operation. All parameters within design thresholds.,None
+14,E-189,2026-02-28,Ellen Ripley,"{""temperature"": 88.5, ""pressure"": 3.3, ""vibration"": 4.0}",Fail,Slight thermal overload observed.,Verify cooling water flow rate and clean radiator.
+15,V-147,2025-11-23,Leonard McCoy,"{""temperature"": 54.3, ""pressure"": 7.2, ""vibration"": 2.78}",Pass,Normal operation. All parameters within design thresholds.,None
+16,M-196,2026-03-13,Ford Prefect,"{""temperature"": 54.0, ""pressure"": 4.3, ""vibration"": 8.22}",Fail,High vibration levels detected on drive shaft.,Schedule vibration analysis and bearing alignment.
+17,T-125,2025-01-11,Leonard McCoy,"{""temperature"": 96.8, ""pressure"": 14.8, ""vibration"": 4.19}",Fail,Slight thermal overload observed.,Verify cooling water flow rate and clean radiator.
+18,B-200,2025-01-26,Ellen Ripley,"{""temperature"": 71.6, ""pressure"": 14.5, ""vibration"": 7.04}",Warning,High vibration levels detected on drive shaft.,Schedule vibration analysis and bearing alignment.
+19,E-133,2024-02-23,Leonard McCoy,"{""temperature"": 68.8, ""pressure"": 6.2, ""vibration"": 7.97}",Warning,High vibration levels detected on drive shaft.,Schedule vibration analysis and bearing alignment.
+20,B-137,2024-03-26,Jane Goodall,"{""temperature"": 56.4, ""pressure"": 13.7, ""vibration"": 1.68}",Pass,Normal operation. All parameters within design thresholds.,None
+21,M-156,2024-04-03,Jane Goodall,"{""temperature"": 89.0, ""pressure"": 13.4, ""vibration"": 7.94}",Fail,High vibration levels detected on drive shaft.,Schedule vibration analysis and bearing alignment.
+22,M-107,2025-02-09,Ellen Ripley,"{""temperature"": 62.4, ""pressure"": 6.4, ""vibration"": 1.15}",Pass,Normal operation. All parameters within design thresholds.,None
+23,P-129,2024-01-29,Arthur Dent,"{""temperature"": 95.8, ""pressure"": 12.7, ""vibration"": 5.7}",Warning,High vibration levels detected on drive shaft.,Schedule vibration analysis and bearing alignment.
+24,T-118,2024-02-09,Arthur Dent,"{""temperature"": 95.0, ""pressure"": 7.6, ""vibration"": 7.15}",Fail,High vibration levels detected on drive shaft.,Schedule vibration analysis and bearing alignment.
+25,E-158,2025-09-22,David Attenborough,"{""temperature"": 94.4, ""pressure"": 1.3, ""vibration"": 2.23}",Warning,Slight thermal overload observed.,Verify cooling water flow rate and clean radiator.
+26,B-171,2026-01-14,Ellen Ripley,"{""temperature"": 71.7, ""pressure"": 2.6, ""vibration"": 2.8}",Pass,Normal operation. All parameters within design thresholds.,None
+27,P-139,2024-05-04,David Attenborough,"{""temperature"": 54.3, ""pressure"": 9.9, ""vibration"": 5.48}",Pass,Normal operation. All parameters within design thresholds.,None
+28,V-109,2024-04-23,Ford Prefect,"{""temperature"": 75.8, ""pressure"": 1.2, ""vibration"": 4.62}",Pass,Normal operation. All parameters within design thresholds.,None
+29,C-131,2026-01-05,Jane Goodall,"{""temperature"": 57.5, ""pressure"": 1.0, ""vibration"": 3.32}",Pass,Normal operation. All parameters within design thresholds.,None
+30,M-174,2025-03-02,Jane Goodall,"{""temperature"": 79.9, ""pressure"": 2.2, ""vibration"": 8.3}",Warning,High vibration levels detected on drive shaft.,Schedule vibration analysis and bearing alignment.
+31,C-168,2025-07-11,Ellen Ripley,"{""temperature"": 87.2, ""pressure"": 8.1, ""vibration"": 0.66}",Fail,Slight thermal overload observed.,Verify cooling water flow rate and clean radiator.
+32,V-106,2025-10-12,Ford Prefect,"{""temperature"": 98.9, ""pressure"": 4.6, ""vibration"": 0.63}",Warning,Slight thermal overload observed.,Verify cooling water flow rate and clean radiator.
+33,V-145,2024-09-03,Leonard McCoy,"{""temperature"": 79.4, ""pressure"": 2.5, ""vibration"": 5.16}",Pass,Normal operation. All parameters within design thresholds.,None
+34,C-197,2024-12-06,Jane Goodall,"{""temperature"": 42.7, ""pressure"": 8.6, ""vibration"": 7.01}",Warning,High vibration levels detected on drive shaft.,Schedule vibration analysis and bearing alignment.
+35,B-200,2025-12-02,Ford Prefect,"{""temperature"": 98.8, ""pressure"": 7.7, ""vibration"": 1.96}",Warning,Slight thermal overload observed.,Verify cooling water flow rate and clean radiator.
+36,V-109,2026-01-03,Ford Prefect,"{""temperature"": 42.2, ""pressure"": 3.8, ""vibration"": 6.83}",Warning,High vibration levels detected on drive shaft.,Schedule vibration analysis and bearing alignment.
+37,V-141,2024-11-13,Ellen Ripley,"{""temperature"": 63.9, ""pressure"": 12.4, ""vibration"": 4.29}",Pass,Normal operation. All parameters within design thresholds.,None
+38,V-105,2026-02-10,Leonard McCoy,"{""temperature"": 51.5, ""pressure"": 6.0, ""vibration"": 6.75}",Fail,High vibration levels detected on drive shaft.,Schedule vibration analysis and bearing alignment.
+39,T-135,2024-05-07,Arthur Dent,"{""temperature"": 66.2, ""pressure"": 6.6, ""vibration"": 4.02}",Pass,Normal operation. All parameters within design thresholds.,None
+40,V-150,2024-12-13,Jane Goodall,"{""temperature"": 69.8, ""pressure"": 8.0, ""vibration"": 7.89}",Fail,High vibration levels detected on drive shaft.,Schedule vibration analysis and bearing alignment.
+41,B-111,2026-01-14,Ford Prefect,"{""temperature"": 44.7, ""pressure"": 9.4, ""vibration"": 7.08}",Fail,High vibration levels detected on drive shaft.,Schedule vibration analysis and bearing alignment.
+42,B-142,2024-04-15,David Attenborough,"{""temperature"": 59.7, ""pressure"": 5.1, ""vibration"": 4.07}",Pass,Normal operation. All parameters within design thresholds.,None
+43,T-192,2025-03-12,Jane Goodall,"{""temperature"": 81.4, ""pressure"": 5.9, ""vibration"": 0.84}",Pass,Normal operation. All parameters within design thresholds.,None
+44,M-146,2025-09-21,Ford Prefect,"{""temperature"": 56.5, ""pressure"": 14.7, ""vibration"": 8.08}",Warning,High vibration levels detected on drive shaft.,Schedule vibration analysis and bearing alignment.
+45,C-186,2025-10-14,Ford Prefect,"{""temperature"": 61.8, ""pressure"": 12.2, ""vibration"": 5.94}",Warning,High vibration levels detected on drive shaft.,Schedule vibration analysis and bearing alignment.
+46,C-119,2025-09-14,Leonard McCoy,"{""temperature"": 86.9, ""pressure"": 1.5, ""vibration"": 1.04}",Fail,Slight thermal overload observed.,Verify cooling water flow rate and clean radiator.
+47,V-147,2025-01-27,Ellen Ripley,"{""temperature"": 41.9, ""pressure"": 3.1, ""vibration"": 4.1}",Pass,Normal operation. All parameters within design thresholds.,None
+48,P-148,2025-01-15,Ford Prefect,"{""temperature"": 85.8, ""pressure"": 9.0, ""vibration"": 4.74}",Fail,Slight thermal overload observed.,Verify cooling water flow rate and clean radiator.
+49,V-141,2025-10-27,Arthur Dent,"{""temperature"": 55.0, ""pressure"": 2.6, ""vibration"": 6.39}",Fail,High vibration levels detected on drive shaft.,Schedule vibration analysis and bearing alignment.
+50,M-167,2025-01-31,Ellen Ripley,"{""temperature"": 47.1, ""pressure"": 11.8, ""vibration"": 6.13}",Warning,High vibration levels detected on drive shaft.,Schedule vibration analysis and bearing alignment.
+51,M-179,2024-10-19,Leonard McCoy,"{""temperature"": 95.0, ""pressure"": 7.9, ""vibration"": 1.48}",Warning,Slight thermal overload observed.,Verify cooling water flow rate and clean radiator.
+52,E-158,2024-06-25,Leonard McCoy,"{""temperature"": 66.7, ""pressure"": 2.2, ""vibration"": 5.96}",Fail,High vibration levels detected on drive shaft.,Schedule vibration analysis and bearing alignment.
+53,C-186,2024-12-21,Leonard McCoy,"{""temperature"": 43.9, ""pressure"": 8.6, ""vibration"": 7.63}",Warning,High vibration levels detected on drive shaft.,Schedule vibration analysis and bearing alignment.
+54,T-192,2025-12-27,Leonard McCoy,"{""temperature"": 78.3, ""pressure"": 12.1, ""vibration"": 4.57}",Pass,Normal operation. All parameters within design thresholds.,None
+55,P-116,2024-07-24,Jane Goodall,"{""temperature"": 54.2, ""pressure"": 7.9, ""vibration"": 3.39}",Pass,Normal operation. All parameters within design thresholds.,None
+56,M-174,2025-01-12,Ford Prefect,"{""temperature"": 88.2, ""pressure"": 8.7, ""vibration"": 5.4}",Warning,Slight thermal overload observed.,Verify cooling water flow rate and clean radiator.
+57,V-109,2024-11-12,Ford Prefect,"{""temperature"": 100.0, ""pressure"": 11.1, ""vibration"": 4.71}",Fail,Slight thermal overload observed.,Verify cooling water flow rate and clean radiator.
+58,M-174,2024-03-16,Jane Goodall,"{""temperature"": 98.3, ""pressure"": 10.0, ""vibration"": 4.1}",Fail,Slight thermal overload observed.,Verify cooling water flow rate and clean radiator.
+59,E-117,2026-04-28,Ellen Ripley,"{""temperature"": 78.4, ""pressure"": 3.5, ""vibration"": 8.23}",Fail,High vibration levels detected on drive shaft.,Schedule vibration analysis and bearing alignment.
+60,C-165,2024-02-26,David Attenborough,"{""temperature"": 71.1, ""pressure"": 5.3, ""vibration"": 1.8}",Pass,Normal operation. All parameters within design thresholds.,None
+61,V-191,2024-08-18,Arthur Dent,"{""temperature"": 96.8, ""pressure"": 8.3, ""vibration"": 2.77}",Warning,Slight thermal overload observed.,Verify cooling water flow rate and clean radiator.
+62,E-133,2024-07-20,Leonard McCoy,"{""temperature"": 97.4, ""pressure"": 4.8, ""vibration"": 5.5}",Warning,Slight thermal overload observed.,Verify cooling water flow rate and clean radiator.
+63,C-165,2025-10-18,Jane Goodall,"{""temperature"": 75.5, ""pressure"": 9.1, ""vibration"": 1.87}",Pass,Normal operation. All parameters within design thresholds.,None
+64,T-180,2026-01-07,Ellen Ripley,"{""temperature"": 60.3, ""pressure"": 13.9, ""vibration"": 0.83}",Pass,Normal operation. All parameters within design thresholds.,None
+65,E-104,2024-03-24,David Attenborough,"{""temperature"": 96.9, ""pressure"": 11.8, ""vibration"": 2.62}",Warning,Slight thermal overload observed.,Verify cooling water flow rate and clean radiator.
+66,C-199,2025-08-08,Ford Prefect,"{""temperature"": 77.1, ""pressure"": 1.4, ""vibration"": 7.61}",Fail,High vibration levels detected on drive shaft.,Schedule vibration analysis and bearing alignment.
+67,M-183,2024-11-05,Ford Prefect,"{""temperature"": 54.7, ""pressure"": 12.3, ""vibration"": 3.75}",Pass,Normal operation. All parameters within design thresholds.,None
+68,T-159,2024-03-15,Leonard McCoy,"{""temperature"": 43.6, ""pressure"": 7.2, ""vibration"": 4.37}",Pass,Normal operation. All parameters within design thresholds.,None
+69,T-127,2024-12-14,Ellen Ripley,"{""temperature"": 48.6, ""pressure"": 13.1, ""vibration"": 3.05}",Pass,Normal operation. All parameters within design thresholds.,None
+70,V-145,2025-02-12,Jane Goodall,"{""temperature"": 85.6, ""pressure"": 8.2, ""vibration"": 1.35}",Warning,Slight thermal overload observed.,Verify cooling water flow rate and clean radiator.
+71,C-160,2024-05-05,Arthur Dent,"{""temperature"": 67.0, ""pressure"": 3.0, ""vibration"": 0.9}",Pass,Normal operation. All parameters within design thresholds.,None
+72,V-150,2025-09-22,Ford Prefect,"{""temperature"": 54.9, ""pressure"": 13.1, ""vibration"": 1.78}",Pass,Normal operation. All parameters within design thresholds.,None
+73,B-142,2025-08-14,Leonard McCoy,"{""temperature"": 58.8, ""pressure"": 11.7, ""vibration"": 4.49}",Pass,Normal operation. All parameters within design thresholds.,None
+74,V-166,2025-04-23,Ford Prefect,"{""temperature"": 92.7, ""pressure"": 8.0, ""vibration"": 1.22}",Fail,Slight thermal overload observed.,Verify cooling water flow rate and clean radiator.
+75,C-165,2025-04-13,Jane Goodall,"{""temperature"": 52.9, ""pressure"": 5.9, ""vibration"": 0.9}",Pass,Normal operation. All parameters within design thresholds.,None
+76,E-164,2025-09-03,Leonard McCoy,"{""temperature"": 80.4, ""pressure"": 5.0, ""vibration"": 0.57}",Pass,Normal operation. All parameters within design thresholds.,None
+77,E-114,2025-03-17,Jane Goodall,"{""temperature"": 92.9, ""pressure"": 11.2, ""vibration"": 6.61}",Fail,High vibration levels detected on drive shaft.,Schedule vibration analysis and bearing alignment.
+78,V-106,2025-02-14,David Attenborough,"{""temperature"": 74.2, ""pressure"": 3.7, ""vibration"": 4.93}",Pass,Normal operation. All parameters within design thresholds.,None
+79,C-110,2025-01-30,Ellen Ripley,"{""temperature"": 67.0, ""pressure"": 8.7, ""vibration"": 7.1}",Warning,High vibration levels detected on drive shaft.,Schedule vibration analysis and bearing alignment.
+80,E-117,2024-04-09,Ford Prefect,"{""temperature"": 62.4, ""pressure"": 14.8, ""vibration"": 4.96}",Pass,Normal operation. All parameters within design thresholds.,None
+81,V-147,2026-02-12,Jane Goodall,"{""temperature"": 51.9, ""pressure"": 8.1, ""vibration"": 4.5}",Pass,Normal operation. All parameters within design thresholds.,None
+82,V-106,2024-02-09,Jane Goodall,"{""temperature"": 82.8, ""pressure"": 12.3, ""vibration"": 4.65}",Pass,Normal operation. All parameters within design thresholds.,None
+83,P-120,2025-09-12,Ellen Ripley,"{""temperature"": 48.4, ""pressure"": 14.0, ""vibration"": 3.05}",Pass,Normal operation. All parameters within design thresholds.,None
+84,P-151,2025-09-23,Leonard McCoy,"{""temperature"": 90.6, ""pressure"": 9.3, ""vibration"": 4.56}",Fail,Slight thermal overload observed.,Verify cooling water flow rate and clean radiator.
+85,V-191,2025-07-30,Arthur Dent,"{""temperature"": 68.5, ""pressure"": 1.2, ""vibration"": 3.15}",Pass,Normal operation. All parameters within design thresholds.,None
+86,V-115,2025-03-02,Ellen Ripley,"{""temperature"": 58.5, ""pressure"": 13.6, ""vibration"": 7.48}",Warning,High vibration levels detected on drive shaft.,Schedule vibration analysis and bearing alignment.
+87,T-177,2025-04-30,Arthur Dent,"{""temperature"": 98.0, ""pressure"": 12.0, ""vibration"": 6.71}",Warning,High vibration levels detected on drive shaft.,Schedule vibration analysis and bearing alignment.
+88,T-193,2024-02-22,Ellen Ripley,"{""temperature"": 68.8, ""pressure"": 8.3, ""vibration"": 6.27}",Fail,High vibration levels detected on drive shaft.,Schedule vibration analysis and bearing alignment.
+89,C-119,2026-04-21,Leonard McCoy,"{""temperature"": 54.5, ""pressure"": 9.0, ""vibration"": 6.1}",Warning,High vibration levels detected on drive shaft.,Schedule vibration analysis and bearing alignment.
+90,P-103,2025-03-27,Arthur Dent,"{""temperature"": 65.1, ""pressure"": 6.8, ""vibration"": 2.13}",Pass,Normal operation. All parameters within design thresholds.,None
+91,C-165,2026-03-04,Ellen Ripley,"{""temperature"": 95.2, ""pressure"": 13.2, ""vibration"": 6.39}",Warning,High vibration levels detected on drive shaft.,Schedule vibration analysis and bearing alignment.
+92,V-191,2024-05-21,Ellen Ripley,"{""temperature"": 52.4, ""pressure"": 5.6, ""vibration"": 5.8}",Fail,High vibration levels detected on drive shaft.,Schedule vibration analysis and bearing alignment.
+93,V-141,2024-06-26,Ford Prefect,"{""temperature"": 94.7, ""pressure"": 5.8, ""vibration"": 3.33}",Fail,Slight thermal overload observed.,Verify cooling water flow rate and clean radiator.
+94,M-179,2025-05-10,Jane Goodall,"{""temperature"": 97.4, ""pressure"": 4.9, ""vibration"": 2.89}",Fail,Slight thermal overload observed.,Verify cooling water flow rate and clean radiator.
+95,C-199,2024-10-22,Leonard McCoy,"{""temperature"": 52.4, ""pressure"": 10.9, ""vibration"": 3.04}",Pass,Normal operation. All parameters within design thresholds.,None
+96,V-145,2025-07-27,Leonard McCoy,"{""temperature"": 56.4, ""pressure"": 2.7, ""vibration"": 5.91}",Fail,High vibration levels detected on drive shaft.,Schedule vibration analysis and bearing alignment.
+97,P-151,2026-04-18,Arthur Dent,"{""temperature"": 97.3, ""pressure"": 12.3, ""vibration"": 2.82}",Fail,Slight thermal overload observed.,Verify cooling water flow rate and clean radiator.
+98,T-192,2024-03-21,Arthur Dent,"{""temperature"": 95.4, ""pressure"": 10.2, ""vibration"": 6.48}",Warning,High vibration levels detected on drive shaft.,Schedule vibration analysis and bearing alignment.
+99,C-126,2026-04-27,Ellen Ripley,"{""temperature"": 56.3, ""pressure"": 8.9, ""vibration"": 2.67}",Pass,Normal operation. All parameters within design thresholds.,None
+100,E-114,2025-09-22,Leonard McCoy,"{""temperature"": 75.2, ""pressure"": 4.4, ""vibration"": 5.86}",Warning,High vibration levels detected on drive shaft.,Schedule vibration analysis and bearing alignment.
+101,M-182,2024-08-26,David Attenborough,"{""temperature"": 46.0, ""pressure"": 5.6, ""vibration"": 4.28}",Pass,Normal operation. All parameters within design thresholds.,None
+102,C-188,2026-02-28,Jane Goodall,"{""temperature"": 40.3, ""pressure"": 8.7, ""vibration"": 7.93}",Fail,High vibration levels detected on drive shaft.,Schedule vibration analysis and bearing alignment.
+103,V-184,2025-05-02,Ford Prefect,"{""temperature"": 79.0, ""pressure"": 11.6, ""vibration"": 2.8}",Pass,Normal operation. All parameters within design thresholds.,None
+104,B-137,2025-10-23,David Attenborough,"{""temperature"": 94.5, ""pressure"": 2.3, ""vibration"": 5.09}",Warning,Slight thermal overload observed.,Verify cooling water flow rate and clean radiator.
+105,M-123,2025-03-03,Jane Goodall,"{""temperature"": 96.0, ""pressure"": 1.5, ""vibration"": 7.19}",Fail,High vibration levels detected on drive shaft.,Schedule vibration analysis and bearing alignment.
+106,B-124,2026-02-05,Arthur Dent,"{""temperature"": 92.6, ""pressure"": 1.1, ""vibration"": 5.04}",Warning,Slight thermal overload observed.,Verify cooling water flow rate and clean radiator.
+107,B-143,2024-10-18,Ford Prefect,"{""temperature"": 99.3, ""pressure"": 8.6, ""vibration"": 4.45}",Warning,Slight thermal overload observed.,Verify cooling water flow rate and clean radiator.
+108,C-165,2025-04-24,Arthur Dent,"{""temperature"": 51.6, ""pressure"": 2.6, ""vibration"": 1.8}",Pass,Normal operation. All parameters within design thresholds.,None
+109,T-159,2025-10-25,Arthur Dent,"{""temperature"": 83.1, ""pressure"": 1.2, ""vibration"": 3.2}",Pass,Normal operation. All parameters within design thresholds.,None
+110,T-138,2025-08-04,Leonard McCoy,"{""temperature"": 85.4, ""pressure"": 3.5, ""vibration"": 7.35}",Fail,High vibration levels detected on drive shaft.,Schedule vibration analysis and bearing alignment.

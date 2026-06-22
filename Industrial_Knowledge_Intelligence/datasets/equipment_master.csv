@@ -1,0 +1,101 @@
+equipment_id,name,type,model,manufacturer,installation_date,location,criticality,max_temperature_c,operating_pressure_bar
+E-101,Shell & Tube Heat Exchanger E-101,Exchanger,ThermoX Exchanger,Alfa Laval,2016-04-01,Sector A,High,155.51,22.65
+P-102,Centrifugal Pump P-102,Pump,TX-100 Flow,Flowserve,2022-08-03,Utility Yard,Low,290.29,6.7
+P-103,Centrifugal Pump P-103,Pump,TX-100 Flow,Flowserve,2017-06-14,Sector B,Low,278.89,107.97
+E-104,Shell & Tube Heat Exchanger E-104,Exchanger,ThermoX Exchanger,Alfa Laval,2021-02-10,Area 2,Medium,235.19,43.17
+V-105,Control Valve V-105,Valve,FlowControl V80,Emerson,2015-01-27,Sector B,Critical,192.7,25.01
+V-106,Control Valve V-106,Valve,FlowControl V80,Emerson,2018-10-10,Sector A,Low,208.17,55.13
+M-107,Induction Motor M-107,Motor,PowerMax M400,Siemens,2021-10-08,Area 1,Low,344.6,81.36
+B-108,Steam Boiler B-108,Boiler,Vulcan-S Boiler,Babcock & Wilcox,2015-11-19,Phase 3,High,383.47,93.54
+V-109,Control Valve V-109,Valve,FlowControl V80,Emerson,2019-01-21,Phase 3,Medium,334.78,8.78
+C-110,Reciprocating Compressor C-110,Compressor,SuperFlow C20,Ingersoll Rand,2023-09-02,Area 1,Low,393.57,130.24
+B-111,Steam Boiler B-111,Boiler,Vulcan-S Boiler,Babcock & Wilcox,2018-02-12,Area 2,High,123.44,54.58
+E-112,Shell & Tube Heat Exchanger E-112,Exchanger,ThermoX Exchanger,Alfa Laval,2017-12-29,Utility Yard,Low,297.56,27.33
+E-113,Shell & Tube Heat Exchanger E-113,Exchanger,ThermoX Exchanger,Alfa Laval,2017-09-29,Sector B,Critical,207.99,148.45
+E-114,Shell & Tube Heat Exchanger E-114,Exchanger,ThermoX Exchanger,Alfa Laval,2022-09-19,Phase 3,Medium,327.0,126.74
+V-115,Control Valve V-115,Valve,FlowControl V80,Emerson,2015-08-18,Sector B,Low,373.97,61.37
+P-116,Centrifugal Pump P-116,Pump,TX-100 Flow,Flowserve,2017-05-14,Phase 3,High,142.92,75.89
+E-117,Shell & Tube Heat Exchanger E-117,Exchanger,ThermoX Exchanger,Alfa Laval,2020-02-23,Sector B,High,114.46,112.26
+T-118,Gas Turbine T-118,Turbine,Zephyr-3 Turbine,General Electric,2017-12-12,Utility Yard,Critical,410.15,61.11
+C-119,Reciprocating Compressor C-119,Compressor,SuperFlow C20,Ingersoll Rand,2016-07-20,Phase 3,Critical,95.45,8.97
+P-120,Centrifugal Pump P-120,Pump,TX-100 Flow,Flowserve,2016-09-18,Utility Yard,Medium,368.91,64.48
+P-121,Centrifugal Pump P-121,Pump,TX-100 Flow,Flowserve,2019-04-26,Area 2,Critical,266.35,145.72
+V-122,Control Valve V-122,Valve,FlowControl V80,Emerson,2015-02-17,Utility Yard,Low,325.87,81.47
+M-123,Induction Motor M-123,Motor,PowerMax M400,Siemens,2023-08-15,Utility Yard,High,103.51,66.35
+B-124,Steam Boiler B-124,Boiler,Vulcan-S Boiler,Babcock & Wilcox,2015-01-14,Utility Yard,High,439.04,114.77
+T-125,Gas Turbine T-125,Turbine,Zephyr-3 Turbine,General Electric,2016-03-11,Utility Yard,High,388.25,77.13
+C-126,Reciprocating Compressor C-126,Compressor,SuperFlow C20,Ingersoll Rand,2016-09-18,Area 1,Medium,270.36,117.24
+T-127,Gas Turbine T-127,Turbine,Zephyr-3 Turbine,General Electric,2015-01-03,Phase 3,High,250.56,18.56
+M-128,Induction Motor M-128,Motor,PowerMax M400,Siemens,2018-06-13,Sector B,Low,153.94,85.97
+P-129,Centrifugal Pump P-129,Pump,TX-100 Flow,Flowserve,2015-12-17,Utility Yard,Critical,378.25,146.74
+T-130,Gas Turbine T-130,Turbine,Zephyr-3 Turbine,General Electric,2023-08-03,Sector B,Medium,317.3,142.13
+C-131,Reciprocating Compressor C-131,Compressor,SuperFlow C20,Ingersoll Rand,2017-12-21,Phase 3,Critical,436.1,139.48
+V-132,Control Valve V-132,Valve,FlowControl V80,Emerson,2023-03-09,Utility Yard,Medium,338.05,61.05
+E-133,Shell & Tube Heat Exchanger E-133,Exchanger,ThermoX Exchanger,Alfa Laval,2022-04-15,Area 1,Critical,410.85,68.82
+C-134,Reciprocating Compressor C-134,Compressor,SuperFlow C20,Ingersoll Rand,2017-07-09,Sector A,High,68.2,83.98
+T-135,Gas Turbine T-135,Turbine,Zephyr-3 Turbine,General Electric,2017-06-21,Sector A,Low,336.06,10.71
+P-136,Centrifugal Pump P-136,Pump,TX-100 Flow,Flowserve,2015-05-09,Area 1,Low,260.52,43.21
+B-137,Steam Boiler B-137,Boiler,Vulcan-S Boiler,Babcock & Wilcox,2017-05-27,Phase 3,Medium,342.11,132.59
+T-138,Gas Turbine T-138,Turbine,Zephyr-3 Turbine,General Electric,2020-04-20,Sector B,Critical,374.92,30.18
+P-139,Centrifugal Pump P-139,Pump,TX-100 Flow,Flowserve,2022-05-23,Area 2,High,225.2,71.12
+E-140,Shell & Tube Heat Exchanger E-140,Exchanger,ThermoX Exchanger,Alfa Laval,2015-08-10,Utility Yard,Low,83.64,109.78
+V-141,Control Valve V-141,Valve,FlowControl V80,Emerson,2016-03-23,Sector B,Medium,134.18,68.39
+B-142,Steam Boiler B-142,Boiler,Vulcan-S Boiler,Babcock & Wilcox,2017-01-21,Area 1,Critical,157.42,138.64
+B-143,Steam Boiler B-143,Boiler,Vulcan-S Boiler,Babcock & Wilcox,2021-03-04,Sector A,Low,314.34,82.01
+P-144,Centrifugal Pump P-144,Pump,TX-100 Flow,Flowserve,2016-01-18,Sector B,Medium,218.5,73.24
+V-145,Control Valve V-145,Valve,FlowControl V80,Emerson,2019-07-01,Sector A,Medium,207.8,147.83
+M-146,Induction Motor M-146,Motor,PowerMax M400,Siemens,2020-02-07,Area 1,Critical,331.67,110.11
+V-147,Control Valve V-147,Valve,FlowControl V80,Emerson,2021-03-26,Utility Yard,Critical,120.37,45.91
+P-148,Centrifugal Pump P-148,Pump,TX-100 Flow,Flowserve,2021-06-30,Utility Yard,Low,351.71,10.46
+T-149,Gas Turbine T-149,Turbine,Zephyr-3 Turbine,General Electric,2020-05-06,Phase 3,Medium,82.18,77.16
+V-150,Control Valve V-150,Valve,FlowControl V80,Emerson,2017-01-31,Sector A,Low,323.33,36.81
+P-151,Centrifugal Pump P-151,Pump,TX-100 Flow,Flowserve,2021-05-22,Sector B,Low,301.56,64.05
+T-152,Gas Turbine T-152,Turbine,Zephyr-3 Turbine,General Electric,2021-05-04,Phase 3,High,424.54,32.23
+E-153,Shell & Tube Heat Exchanger E-153,Exchanger,ThermoX Exchanger,Alfa Laval,2018-07-10,Sector B,High,214.36,101.41
+M-154,Induction Motor M-154,Motor,PowerMax M400,Siemens,2020-02-16,Area 1,Low,63.63,93.93
+T-155,Gas Turbine T-155,Turbine,Zephyr-3 Turbine,General Electric,2016-02-14,Sector A,Medium,257.3,21.6
+M-156,Induction Motor M-156,Motor,PowerMax M400,Siemens,2015-10-09,Sector B,High,171.15,66.85
+T-157,Gas Turbine T-157,Turbine,Zephyr-3 Turbine,General Electric,2022-11-21,Area 1,Low,320.47,84.08
+E-158,Shell & Tube Heat Exchanger E-158,Exchanger,ThermoX Exchanger,Alfa Laval,2016-02-29,Sector B,High,105.02,17.84
+T-159,Gas Turbine T-159,Turbine,Zephyr-3 Turbine,General Electric,2016-09-28,Area 1,High,295.88,108.21
+C-160,Reciprocating Compressor C-160,Compressor,SuperFlow C20,Ingersoll Rand,2022-09-16,Utility Yard,High,257.11,39.17
+V-161,Control Valve V-161,Valve,FlowControl V80,Emerson,2015-07-28,Sector A,Critical,383.45,8.52
+M-162,Induction Motor M-162,Motor,PowerMax M400,Siemens,2023-08-25,Sector B,High,123.02,67.39
+E-163,Shell & Tube Heat Exchanger E-163,Exchanger,ThermoX Exchanger,Alfa Laval,2019-10-18,Phase 3,Low,103.63,141.87
+E-164,Shell & Tube Heat Exchanger E-164,Exchanger,ThermoX Exchanger,Alfa Laval,2016-09-02,Phase 3,Low,385.49,88.21
+C-165,Reciprocating Compressor C-165,Compressor,SuperFlow C20,Ingersoll Rand,2019-10-27,Sector B,Low,180.22,135.05
+V-166,Control Valve V-166,Valve,FlowControl V80,Emerson,2015-06-13,Area 1,Medium,326.01,100.71
+M-167,Induction Motor M-167,Motor,PowerMax M400,Siemens,2023-10-01,Phase 3,Critical,439.8,112.92
+C-168,Reciprocating Compressor C-168,Compressor,SuperFlow C20,Ingersoll Rand,2016-10-27,Sector B,Critical,69.67,111.01
+M-169,Induction Motor M-169,Motor,PowerMax M400,Siemens,2019-08-14,Utility Yard,Medium,164.05,118.53
+P-170,Centrifugal Pump P-170,Pump,TX-100 Flow,Flowserve,2019-04-16,Sector A,Critical,146.75,122.85
+B-171,Steam Boiler B-171,Boiler,Vulcan-S Boiler,Babcock & Wilcox,2018-12-03,Area 1,Medium,146.94,99.68
+B-172,Steam Boiler B-172,Boiler,Vulcan-S Boiler,Babcock & Wilcox,2018-09-06,Area 1,Low,437.09,43.31
+E-173,Shell & Tube Heat Exchanger E-173,Exchanger,ThermoX Exchanger,Alfa Laval,2020-09-17,Area 2,High,426.3,19.07
+M-174,Induction Motor M-174,Motor,PowerMax M400,Siemens,2017-01-01,Phase 3,High,74.92,90.29
+M-175,Induction Motor M-175,Motor,PowerMax M400,Siemens,2023-03-04,Area 1,Critical,296.42,77.69
+B-176,Steam Boiler B-176,Boiler,Vulcan-S Boiler,Babcock & Wilcox,2021-06-19,Sector B,High,77.31,66.54
+T-177,Gas Turbine T-177,Turbine,Zephyr-3 Turbine,General Electric,2021-01-14,Utility Yard,Medium,202.05,12.36
+E-178,Shell & Tube Heat Exchanger E-178,Exchanger,ThermoX Exchanger,Alfa Laval,2018-09-14,Phase 3,High,318.72,20.44
+M-179,Induction Motor M-179,Motor,PowerMax M400,Siemens,2020-09-08,Area 1,Critical,187.21,105.19
+T-180,Gas Turbine T-180,Turbine,Zephyr-3 Turbine,General Electric,2016-06-05,Sector B,Critical,319.32,58.11
+E-181,Shell & Tube Heat Exchanger E-181,Exchanger,ThermoX Exchanger,Alfa Laval,2016-12-13,Phase 3,High,218.37,125.39
+M-182,Induction Motor M-182,Motor,PowerMax M400,Siemens,2018-03-21,Sector B,Critical,366.45,91.79
+M-183,Induction Motor M-183,Motor,PowerMax M400,Siemens,2020-03-19,Area 2,Critical,323.49,77.65
+V-184,Control Valve V-184,Valve,FlowControl V80,Emerson,2023-04-03,Sector B,Low,170.68,100.25
+T-185,Gas Turbine T-185,Turbine,Zephyr-3 Turbine,General Electric,2018-10-04,Sector A,Medium,322.39,35.25
+C-186,Reciprocating Compressor C-186,Compressor,SuperFlow C20,Ingersoll Rand,2016-08-26,Sector A,Low,155.49,72.32
+V-187,Control Valve V-187,Valve,FlowControl V80,Emerson,2023-08-14,Sector A,Critical,221.63,95.21
+C-188,Reciprocating Compressor C-188,Compressor,SuperFlow C20,Ingersoll Rand,2023-01-21,Utility Yard,Critical,252.81,38.11
+E-189,Shell & Tube Heat Exchanger E-189,Exchanger,ThermoX Exchanger,Alfa Laval,2022-09-17,Sector A,Low,363.58,34.39
+V-190,Control Valve V-190,Valve,FlowControl V80,Emerson,2022-10-21,Phase 3,Critical,79.59,38.88
+V-191,Control Valve V-191,Valve,FlowControl V80,Emerson,2016-05-12,Area 2,Medium,372.55,100.8
+T-192,Gas Turbine T-192,Turbine,Zephyr-3 Turbine,General Electric,2021-09-04,Area 1,Critical,298.93,108.45
+T-193,Gas Turbine T-193,Turbine,Zephyr-3 Turbine,General Electric,2019-10-14,Phase 3,Critical,409.91,112.06
+B-194,Steam Boiler B-194,Boiler,Vulcan-S Boiler,Babcock & Wilcox,2020-01-18,Area 1,Medium,387.55,43.04
+V-195,Control Valve V-195,Valve,FlowControl V80,Emerson,2020-11-05,Area 2,Medium,167.09,13.47
+M-196,Induction Motor M-196,Motor,PowerMax M400,Siemens,2017-08-18,Area 1,High,184.69,81.94
+C-197,Reciprocating Compressor C-197,Compressor,SuperFlow C20,Ingersoll Rand,2016-09-09,Sector B,Critical,330.64,106.55
+P-198,Centrifugal Pump P-198,Pump,TX-100 Flow,Flowserve,2019-08-27,Area 2,High,271.62,63.53
+C-199,Reciprocating Compressor C-199,Compressor,SuperFlow C20,Ingersoll Rand,2019-09-17,Area 2,Low,394.13,115.31
+B-200,Steam Boiler B-200,Boiler,Vulcan-S Boiler,Babcock & Wilcox,2020-05-07,Sector A,High,176.46,59.72

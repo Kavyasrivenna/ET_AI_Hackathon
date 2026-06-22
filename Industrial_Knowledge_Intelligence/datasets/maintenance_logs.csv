@@ -1,0 +1,121 @@
+log_id,equipment_id,maintenance_date,maintenance_type,description,performed_by,cost,downtime_hours,outcome
+1,M-154,2025-07-05,Predictive,Bearing lubrication,Alex Mercer,1943.14,8.1,Successful
+2,P-144,2025-11-15,Predictive,Bearing overhaul,James Wilson,1486.38,8.7,Successful
+3,T-180,2025-06-30,Preventive,Lube oil flush,Dave Clark,4840.89,1.0,Successful
+4,T-118,2025-04-17,Preventive,Blade inspection,Sarah Connor,3284.47,4.2,Successful
+5,P-198,2025-01-23,Corrective,Bearing overhaul,Sarah Connor,7113.25,8.7,Successful
+6,M-107,2024-12-24,Preventive,Stator winding cleanup,Robert Chen,8141.2,1.2,Successful
+7,V-132,2024-07-23,Preventive,Packing replacement,Mike Miller,1160.26,12.2,Successful
+8,M-128,2025-04-21,Predictive,Shaft alignment,Robert Chen,3198.72,11.1,Incomplete
+9,T-192,2024-04-27,Preventive,Fuel nozzle cleaning,John Doe,4960.95,16.8,Successful
+10,T-149,2025-02-10,Predictive,Rotor balancing,John Doe,5073.62,15.0,Successful
+11,V-190,2026-03-02,Corrective,Actuator calibration,Robert Chen,8364.29,14.2,Successful
+12,T-155,2025-11-08,Corrective,Blade inspection,Dave Clark,5539.36,0.7,Successful
+13,E-163,2024-04-18,Corrective,Pressure test,James Wilson,7589.23,8.5,Successful
+14,M-123,2026-01-21,Predictive,Shaft alignment,Dave Clark,6888.87,9.9,Successful
+15,M-156,2026-04-25,Predictive,Shaft alignment,Sarah Connor,7254.39,15.0,Successful
+16,E-158,2024-09-06,Corrective,Backwash,Sarah Connor,341.08,15.4,Successful
+17,M-128,2024-12-29,Corrective,Shaft alignment,Sarah Connor,7494.69,12.8,Successful
+18,P-102,2025-06-13,Preventive,Seal replacement,Mike Miller,6148.63,9.1,Successful
+19,E-189,2025-05-02,Predictive,Backwash,Alex Mercer,6760.64,2.1,Successful
+20,E-189,2024-09-06,Corrective,Pressure test,Alex Mercer,4749.17,6.5,Failed
+21,B-171,2024-12-04,Corrective,Safety valve testing,Sarah Connor,2675.63,4.5,Successful
+22,V-141,2024-05-02,Predictive,Packing replacement,Mike Miller,1917.63,9.0,Successful
+23,P-198,2025-06-21,Predictive,Oil replacement,John Doe,7094.08,5.7,Successful
+24,P-139,2024-01-15,Predictive,Impeller alignment,Sarah Connor,482.33,1.5,Successful
+25,E-117,2025-10-15,Corrective,Tube bundle cleaning,Robert Chen,203.03,5.5,Successful
+26,P-144,2024-07-07,Preventive,Oil replacement,Robert Chen,4112.93,14.9,Successful
+27,C-110,2025-08-13,Predictive,Piston ring replacement,Mike Miller,1353.26,10.3,Successful
+28,V-132,2024-05-01,Predictive,Positioner tuning,Dave Clark,5107.47,11.3,Successful
+29,T-149,2025-04-06,Corrective,Fuel nozzle cleaning,Robert Chen,5043.61,8.0,Successful
+30,B-108,2025-09-16,Predictive,Tube descaling,Robert Chen,1845.42,4.2,Successful
+31,P-121,2024-09-02,Preventive,Seal replacement,Mike Miller,122.48,8.4,Successful
+32,T-138,2024-02-03,Preventive,Fuel nozzle cleaning,James Wilson,2474.83,15.5,Successful
+33,T-130,2024-09-27,Predictive,Rotor balancing,Alex Mercer,1064.12,4.4,Successful
+34,T-135,2026-04-26,Preventive,Blade inspection,John Doe,1493.75,5.9,Successful
+35,E-173,2024-10-22,Corrective,Tube bundle cleaning,Alex Mercer,5884.9,12.7,Incomplete
+36,C-165,2025-07-06,Corrective,Intercooler cleaning,John Doe,5123.51,16.1,Successful
+37,E-178,2024-09-13,Preventive,Tube bundle cleaning,Mike Miller,8180.05,15.1,Successful
+38,P-103,2026-02-22,Predictive,Oil replacement,Dave Clark,437.95,13.7,Successful
+39,V-184,2025-03-28,Corrective,Packing replacement,Dave Clark,3761.43,14.7,Incomplete
+40,V-161,2024-12-22,Corrective,Seat cleaning,Sarah Connor,5729.12,15.5,Successful
+41,E-189,2025-05-22,Corrective,Backwash,Robert Chen,6488.2,1.1,Successful
+42,E-133,2024-11-27,Preventive,Backwash,Robert Chen,4422.61,17.8,Successful
+43,P-170,2025-04-18,Corrective,Seal replacement,Mike Miller,4454.89,11.4,Successful
+44,T-157,2026-02-17,Preventive,Rotor balancing,Sarah Connor,4713.44,16.7,Successful
+45,V-190,2025-05-11,Preventive,Actuator calibration,James Wilson,5214.52,4.7,Successful
+46,B-171,2024-01-15,Predictive,Safety valve testing,John Doe,1987.49,15.2,Successful
+47,P-116,2025-10-25,Preventive,Bearing overhaul,James Wilson,2551.64,12.8,Successful
+48,M-162,2025-04-28,Preventive,Carbon brush replacement,Dave Clark,1314.99,3.8,Successful
+49,M-196,2024-05-19,Preventive,Shaft alignment,Robert Chen,6736.05,7.8,Incomplete
+50,C-165,2024-09-30,Preventive,Oil filtration,James Wilson,2607.87,10.8,Failed
+51,E-163,2024-06-01,Corrective,Backwash,Sarah Connor,2892.5,13.9,Successful
+52,B-142,2024-07-12,Predictive,Refractory repair,Dave Clark,3316.96,15.5,Successful
+53,V-141,2026-02-01,Corrective,Positioner tuning,Alex Mercer,8402.68,14.4,Successful
+54,P-120,2025-05-22,Preventive,Impeller alignment,Dave Clark,8208.97,6.3,Successful
+55,T-157,2024-04-12,Predictive,Lube oil flush,John Doe,6168.53,7.7,Successful
+56,P-120,2024-03-17,Corrective,Oil replacement,Sarah Connor,5335.38,7.5,Successful
+57,B-143,2025-11-21,Predictive,Safety valve testing,Sarah Connor,5365.11,16.0,Successful
+58,P-170,2024-02-06,Predictive,Seal replacement,Mike Miller,5401.75,16.6,Failed
+59,M-196,2024-04-02,Corrective,Stator winding cleanup,Robert Chen,5423.48,15.8,Successful
+60,E-189,2024-11-02,Preventive,Tube bundle cleaning,Sarah Connor,6787.61,5.6,Successful
+61,C-119,2024-09-07,Predictive,Intercooler cleaning,Dave Clark,5827.12,3.7,Successful
+62,M-179,2025-01-26,Predictive,Bearing lubrication,Alex Mercer,7767.76,3.0,Successful
+63,E-133,2025-04-15,Corrective,Tube bundle cleaning,Robert Chen,4008.13,5.5,Successful
+64,C-110,2025-03-28,Corrective,Oil filtration,James Wilson,8181.04,12.6,Successful
+65,P-139,2024-07-22,Corrective,Bearing overhaul,John Doe,2092.53,10.5,Successful
+66,V-190,2024-10-29,Preventive,Positioner tuning,Sarah Connor,168.02,15.6,Successful
+67,M-107,2025-09-12,Predictive,Carbon brush replacement,Robert Chen,7694.9,5.5,Successful
+68,E-178,2026-04-01,Corrective,Gasket replacement,James Wilson,1697.11,4.9,Successful
+69,C-199,2025-11-06,Predictive,Valve replacement,James Wilson,916.18,11.5,Successful
+70,T-157,2024-02-04,Predictive,Fuel nozzle cleaning,James Wilson,1203.86,16.4,Successful
+71,M-154,2024-06-28,Preventive,Bearing lubrication,Robert Chen,4631.03,17.5,Successful
+72,T-135,2026-04-30,Preventive,Fuel nozzle cleaning,Robert Chen,8031.18,17.4,Successful
+73,P-144,2026-04-03,Preventive,Bearing overhaul,John Doe,1282.36,17.4,Successful
+74,T-193,2025-11-21,Corrective,Fuel nozzle cleaning,John Doe,6741.73,0.7,Successful
+75,T-159,2025-01-12,Predictive,Fuel nozzle cleaning,Dave Clark,3300.61,11.7,Successful
+76,V-187,2024-08-27,Corrective,Actuator calibration,Dave Clark,7527.57,10.3,Incomplete
+77,P-129,2025-10-25,Preventive,Bearing overhaul,James Wilson,2638.4,7.6,Successful
+78,V-105,2024-11-07,Corrective,Actuator calibration,John Doe,2072.32,9.9,Successful
+79,P-148,2025-11-17,Predictive,Bearing overhaul,Dave Clark,6335.06,3.2,Successful
+80,E-113,2025-05-16,Predictive,Backwash,Sarah Connor,374.82,7.0,Successful
+81,C-131,2025-01-06,Preventive,Oil filtration,Dave Clark,7674.25,11.8,Successful
+82,P-136,2024-07-13,Preventive,Bearing overhaul,John Doe,5667.26,11.7,Successful
+83,P-103,2024-02-21,Corrective,Impeller alignment,Mike Miller,6710.62,4.1,Successful
+84,B-171,2024-07-31,Predictive,Refractory repair,Robert Chen,7405.44,6.2,Successful
+85,T-177,2024-01-03,Corrective,Rotor balancing,Mike Miller,4637.81,14.5,Successful
+86,E-104,2024-05-14,Preventive,Pressure test,Robert Chen,6722.82,10.8,Successful
+87,C-134,2024-02-23,Preventive,Intercooler cleaning,Dave Clark,1054.65,1.6,Successful
+88,V-147,2025-06-09,Predictive,Actuator calibration,Alex Mercer,4332.24,17.0,Successful
+89,T-185,2025-06-17,Corrective,Lube oil flush,James Wilson,8197.82,1.6,Successful
+90,T-152,2025-03-12,Predictive,Blade inspection,Alex Mercer,6084.17,8.3,Successful
+91,B-142,2025-09-14,Preventive,Tube descaling,Mike Miller,2410.13,11.6,Successful
+92,B-142,2025-01-25,Predictive,Burner calibration,Alex Mercer,4346.63,8.0,Successful
+93,V-115,2025-11-01,Predictive,Packing replacement,Alex Mercer,3893.06,4.5,Successful
+94,T-159,2025-02-12,Corrective,Blade inspection,Sarah Connor,3684.82,12.1,Successful
+95,P-120,2025-12-04,Corrective,Seal replacement,John Doe,7086.88,2.1,Successful
+96,V-195,2025-01-16,Preventive,Actuator calibration,Dave Clark,8135.65,10.3,Successful
+97,E-153,2024-12-28,Predictive,Backwash,Robert Chen,7793.09,1.4,Successful
+98,E-140,2024-12-26,Preventive,Gasket replacement,Mike Miller,5616.58,4.4,Successful
+99,B-172,2025-01-11,Preventive,Burner calibration,Dave Clark,1999.74,8.0,Successful
+100,C-199,2026-04-18,Predictive,Piston ring replacement,Dave Clark,7904.31,15.0,Successful
+101,B-124,2024-10-06,Predictive,Burner calibration,Sarah Connor,3048.6,3.7,Successful
+102,T-185,2025-02-14,Preventive,Rotor balancing,James Wilson,5418.64,1.0,Successful
+103,M-128,2025-01-20,Corrective,Carbon brush replacement,Sarah Connor,1422.24,6.0,Successful
+104,E-173,2025-09-02,Preventive,Tube bundle cleaning,Mike Miller,1422.24,11.3,Successful
+105,T-135,2025-03-29,Predictive,Lube oil flush,Alex Mercer,5199.44,7.7,Successful
+106,V-166,2024-04-26,Corrective,Positioner tuning,John Doe,2479.27,12.4,Successful
+107,C-186,2024-11-11,Preventive,Valve replacement,Alex Mercer,8369.34,1.5,Successful
+108,M-128,2026-02-24,Preventive,Shaft alignment,Sarah Connor,2856.23,0.6,Successful
+109,M-123,2024-05-12,Corrective,Bearing lubrication,Dave Clark,4793.28,12.2,Successful
+110,P-151,2026-01-29,Preventive,Bearing overhaul,John Doe,3961.94,1.9,Successful
+111,T-155,2025-08-10,Corrective,Lube oil flush,Sarah Connor,1067.46,0.9,Successful
+112,T-180,2025-04-16,Predictive,Fuel nozzle cleaning,John Doe,3768.38,2.4,Successful
+113,T-152,2025-06-20,Preventive,Lube oil flush,Robert Chen,2706.31,6.4,Successful
+114,V-122,2024-03-19,Predictive,Actuator calibration,Dave Clark,4383.6,16.4,Successful
+115,B-194,2026-04-18,Predictive,Refractory repair,Mike Miller,963.56,5.0,Successful
+116,P-120,2026-02-17,Predictive,Seal replacement,Mike Miller,8090.85,11.5,Successful
+117,E-173,2026-02-17,Predictive,Backwash,James Wilson,7862.9,10.4,Successful
+118,T-180,2024-11-26,Predictive,Fuel nozzle cleaning,Mike Miller,3794.01,8.7,Successful
+119,P-136,2025-08-28,Preventive,Oil replacement,Dave Clark,723.2,8.6,Successful
+120,P-148,2024-10-20,Preventive,Seal replacement,Dave Clark,5090.27,7.2,Successful
